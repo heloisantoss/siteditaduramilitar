@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ditadura Militar no Brasil - Portal de Estudos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-red': '#722F37',
+                        'medium-red': '#8B4513',
+                        'light-red': '#A0522D',
+                        'off-white': '#FEFEFE',
+                        'academic-gray': '#2C3E50',
+                        'paper-white': '#FDFDFD'
+                    },
+                    fontFamily: {
+                        'academic': ['Georgia', 'Times New Roman', 'serif'],
+                        'mono': ['Courier New', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            line-height: 1.7;
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+        }
+        
+        .accordion-content.active {
+            max-height: 1200px;
+            transition: max-height 0.6s ease-in;
+        }
+        
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+        
+        .citation {
+            font-style: italic;
+            font-size: 0.9em;
+            color: #555;
+        }
+        
+        .academic-quote {
+            border-left: 4px solid #722F37;
+            background: #f8f9fa;
+            font-style: italic;
+        }
+        
+        .methodology-box {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border: 1px solid #dee2e6;
+        }
+    </style>
+</head>
+<body class="bg-off-white text-gray-800 font-serif scroll-smooth">
+    <!-- Header -->
+    <header class="bg-academic-gray text-off-white shadow-2xl sticky top-0 z-50 border-b-2 border-dark-red">
+        <div class="container mx-auto px-6 py-5">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-xl md:text-2xl font-academic font-bold tracking-wide">INSTITUTO DE PESQUISA HISTÓRICA</h1>
+                    <p class="text-sm text-gray-300 mt-1">Centro de Estudos sobre Autoritarismo no Brasil</p>
+                </div>
+                <nav class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+                    <a href="#introducao" class="hover:text-light-red transition-colors border-b-2 border-transparent hover:border-light-red pb-1">Metodologia</a>
+                    <a href="#contexto" class="hover:text-light-red transition-colors border-b-2 border-transparent hover:border-light-red pb-1">Contexto</a>
+                    <a href="#faqs" class="hover:text-light-red transition-colors border-b-2 border-transparent hover:border-light-red pb-1">Análises</a>
+                    <a href="#recursos" class="hover:text-light-red transition-colors border-b-2 border-transparent hover:border-light-red pb-1">Bibliografia</a>
+                </nav>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <nav id="mobile-menu" class="md:hidden mt-4 space-y-3 hidden text-sm">
+                <a href="#introducao" class="block hover:text-light-red transition-colors py-2 border-b border-gray-600">Metodologia</a>
+                <a href="#contexto" class="block hover:text-light-red transition-colors py-2 border-b border-gray-600">Contexto</a>
+                <a href="#faqs" class="block hover:text-light-red transition-colors py-2 border-b border-gray-600">Análises</a>
+                <a href="#recursos" class="block hover:text-light-red transition-colors py-2">Bibliografia</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-paper-white border-b-4 border-dark-red py-16">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12">
+                    <h1 class="text-3xl md:text-5xl font-academic font-bold text-academic-gray mb-4 tracking-wide">
+                        DITADURA MILITAR BRASILEIRA
+                    </h1>
+                    <div class="w-32 h-1 bg-dark-red mx-auto mb-6"></div>
+                    <h2 class="text-lg md:text-xl text-gray-700 font-academic italic mb-8 leading-relaxed">
+                        Análise Histórica da Violência Estatal: Tortura, Assassinatos e Desaparecimento Forçado no Brasil (1964-1985)
+                    </h2>
+                </div>
+                
+                <div class="methodology-box rounded-lg p-8 mb-8">
+                    <h3 class="text-xl font-bold text-academic-gray mb-4 text-center">RESUMO EXECUTIVO</h3>
+                    <p class="text-gray-700 leading-relaxed text-justify mb-4">
+                        Esta pesquisa apresenta uma análise sistemática do período ditatorial brasileiro, fundamentada em documentação oficial, 
+                        relatórios de comissões da verdade e bibliografia acadêmica especializada. O estudo examina os mecanismos de repressão 
+                        estatal, contextualizando-os no cenário geopolítico da Guerra Fria e documentando suas consequências para a sociedade brasileira.
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-6 mt-6">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-dark-red">21</div>
+                            <div class="text-sm text-gray-600">Anos de Regime</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-dark-red">434</div>
+                            <div class="text-sm text-gray-600">Mortos/Desaparecidos</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-dark-red">20.000+</div>
+                            <div class="text-sm text-gray-600">Pessoas Torturadas</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <a href="#introducao" class="inline-block bg-academic-gray text-off-white px-10 py-4 font-academic text-sm uppercase tracking-wider hover:bg-dark-red transition-colors border-2 border-academic-gray hover:border-dark-red">
+                        Acessar Pesquisa Completa
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metodologia -->
+    <section id="introducao" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-academic font-bold text-academic-gray mb-12 text-center tracking-wide">
+                    I. METODOLOGIA E FUNDAMENTAÇÃO TEÓRICA
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div class="bg-paper-white rounded-lg shadow-lg p-8 border-l-4 border-dark-red">
+                        <h3 class="text-xl font-bold text-academic-gray mb-4">Fontes Primárias</h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="w-2 h-2 bg-dark-red rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                <span>Relatório Final da Comissão Nacional da Verdade (2014)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="w-2 h-2 bg-dark-red rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                <span>Arquivo Nacional - Documentos desclassificados</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="w-2 h-2 bg-dark-red rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                <span>Testemunhos de vítimas e perpetradores</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="w-2 h-2 bg-dark-red rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                <span>Atos Institucionais e legislação do período</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-paper-white rounded-lg shadow-lg p-8 border-l-4 border-medium-red">
+                        <h3 class="text-xl font-bold text-academic-gray mb-4">Fontes Secundárias</h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="w-2 h-2 bg-medium-red rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                <span>Bibliografia acadêmica especializada</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="w-2 h-2 bg-medium-red rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                <span>Teses e dissertações sobre o período</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="w-2 h-2 bg-medium-red rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                <span>Relatórios de organizações internacionais</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="w-2 h-2 bg-medium-red rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                <span>Análises comparativas regionais</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-paper-white rounded-lg shadow-lg p-10 mb-8">
+                    <h3 class="text-2xl font-bold text-academic-gray mb-6 text-center">OBJETO DE ESTUDO</h3>
+                    <p class="text-gray-700 leading-relaxed text-justify mb-6 text-lg">
+                        O presente estudo analisa o período da Ditadura Militar brasileira (1964-1985) sob a perspectiva da violência estatal 
+                        sistemática, examinando os mecanismos de repressão, tortura e eliminação de opositores políticos. A pesquisa fundamenta-se 
+                        na metodologia histórica crítica, privilegiando a análise documental e o cruzamento de fontes diversas.
+                    </p>
+                    
+                    <div class="academic-quote p-6 rounded-lg mb-6">
+                        <p class="text-gray-700 mb-3">
+                            "A violência política não pode ser compreendida apenas como excesso ou desvio, mas como elemento constitutivo 
+                            do próprio regime autoritário, operando através de instituições e práticas sistematizadas."
+                        </p>
+                        <p class="citation text-right">— Comissão Nacional da Verdade, 2014</p>
+                    </div>
+                    
+                    <div class="methodology-box rounded-lg p-6">
+                        <h4 class="font-bold text-academic-gray mb-4">DADOS QUANTITATIVOS CONSOLIDADOS</h4>
+                        <div class="grid md:grid-cols-4 gap-6 text-center">
+                            <div class="border-r border-gray-300 last:border-r-0">
+                                <div class="text-3xl font-bold text-dark-red mb-2">434</div>
+                                <div class="text-sm text-gray-600 uppercase tracking-wide">Mortos e Desaparecidos</div>
+                            </div>
+                            <div class="border-r border-gray-300 last:border-r-0">
+                                <div class="text-3xl font-bold text-dark-red mb-2">20.000+</div>
+                                <div class="text-sm text-gray-600 uppercase tracking-wide">Torturados</div>
+                            </div>
+                            <div class="border-r border-gray-300 last:border-r-0">
+                                <div class="text-3xl font-bold text-dark-red mb-2">377</div>
+                                <div class="text-sm text-gray-600 uppercase tracking-wide">Agentes Identificados</div>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-bold text-dark-red mb-2">245</div>
+                                <div class="text-sm text-gray-600 uppercase tracking-wide">Locais de Tortura</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contexto Histórico -->
+    <section id="contexto" class="py-20 bg-paper-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-academic font-bold text-academic-gray mb-12 text-center tracking-wide">
+                    II. CONTEXTUALIZAÇÃO HISTÓRICA E GEOPOLÍTICA
+                </h2>
+                
+                <div class="bg-gray-50 rounded-lg p-8 mb-12 border-l-4 border-dark-red">
+                    <h3 class="text-2xl font-bold text-academic-gray mb-6">2.1 Antecedentes Estruturais (1945-1964)</h3>
+                    <p class="text-gray-700 leading-relaxed text-justify mb-6">
+                        O golpe militar de 1964 não pode ser compreendido como evento isolado, mas como resultado de tensões estruturais 
+                        acumuladas no período democrático pós-1945. A análise dos antecedentes revela a confluência de fatores internos 
+                        e externos que criaram as condições para a ruptura institucional.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div class="bg-paper-white rounded-lg shadow-lg p-8 border-t-4 border-dark-red">
+                        <h3 class="text-xl font-bold text-academic-gray mb-6">Fatores Domésticos</h3>
+                        <div class="space-y-4">
+                            <div class="border-l-2 border-gray-300 pl-4">
+                                <h4 class="font-semibold text-gray-800 mb-2">Crise Política</h4>
+                                <p class="text-sm text-gray-600">Polarização entre reformistas e conservadores; instabilidade ministerial; crise de governabilidade</p>
+                            </div>
+                            <div class="border-l-2 border-gray-300 pl-4">
+                                <h4 class="font-semibold text-gray-800 mb-2">Crise Econômica</h4>
+                                <p class="text-sm text-gray-600">Inflação descontrolada (91% em 1964); déficit fiscal; pressões distributivas</p>
+                            </div>
+                            <div class="border-l-2 border-gray-300 pl-4">
+                                <h4 class="font-semibold text-gray-800 mb-2">Mobilização Social</h4>
+                                <p class="text-sm text-gray-600">Ligas Camponesas; movimento estudantil; greves operárias; radicalização política</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-paper-white rounded-lg shadow-lg p-8 border-t-4 border-medium-red">
+                        <h3 class="text-xl font-bold text-academic-gray mb-6">Fatores Internacionais</h3>
+                        <div class="space-y-4">
+                            <div class="border-l-2 border-gray-300 pl-4">
+                                <h4 class="font-semibold text-gray-800 mb-2">Guerra Fria</h4>
+                                <p class="text-sm text-gray-600">Doutrina Truman; contenção do comunismo; polarização ideológica global</p>
+                            </div>
+                            <div class="border-l-2 border-gray-300 pl-4">
+                                <h4 class="font-semibold text-gray-800 mb-2">Revolução Cubana</h4>
+                                <p class="text-sm text-gray-600">Impacto regional; temor do "efeito dominó"; pressão norte-americana</p>
+                            </div>
+                            <div class="border-l-2 border-gray-300 pl-4">
+                                <h4 class="font-semibold text-gray-800 mb-2">Aliança para o Progresso</h4>
+                                <p class="text-sm text-gray-600">Programa de modernização conservadora; apoio a regimes anticomunistas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-8 mb-8">
+                    <h3 class="text-2xl font-bold text-academic-gray mb-6">2.2 Arquitetura da Intervenção</h3>
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="methodology-box rounded-lg p-6">
+                            <h4 class="font-bold text-dark-red mb-3 text-center">OPERAÇÃO BROTHER SAM</h4>
+                            <ul class="text-sm space-y-2 text-gray-700">
+                                <li>• Apoio logístico norte-americano</li>
+                                <li>• Frota naval no litoral brasileiro</li>
+                                <li>• Combustível e armamentos</li>
+                                <li>• Reconhecimento diplomático imediato</li>
+                            </ul>
+                        </div>
+                        <div class="methodology-box rounded-lg p-6">
+                            <h4 class="font-bold text-dark-red mb-3 text-center">ARTICULAÇÃO CIVIL</h4>
+                            <ul class="text-sm space-y-2 text-gray-700">
+                                <li>• Instituto de Pesquisas e Estudos Sociais (IPES)</li>
+                                <li>• Instituto Brasileiro de Ação Democrática (IBAD)</li>
+                                <li>• Marcha da Família com Deus</li>
+                                <li>• Setores empresariais e classe média</li>
+                            </ul>
+                        </div>
+                        <div class="methodology-box rounded-lg p-6">
+                            <h4 class="font-bold text-dark-red mb-3 text-center">CONSPIRAÇÃO MILITAR</h4>
+                            <ul class="text-sm space-y-2 text-gray-700">
+                                <li>• Escola Superior de Guerra (ESG)</li>
+                                <li>• Doutrina de Segurança Nacional</li>
+                                <li>• Oficiais "castelistas" e "linha dura"</li>
+                                <li>• Coordenação interforças</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="academic-quote p-8 rounded-lg">
+                    <p class="text-lg text-gray-700 mb-4 leading-relaxed">
+                        "O golpe de 1964 representou a convergência de interesses entre setores das classes dominantes nacionais 
+                        e o imperialismo norte-americano, articulados em torno da necessidade de conter o avanço das forças populares 
+                        e implementar um modelo de desenvolvimento associado e excludente."
+                    </p>
+                    <p class="citation text-right">— DREIFUSS, René. 1964: A Conquista do Estado, 1981</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Análises Section -->
+    <section id="faqs" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-academic font-bold text-academic-gray mb-12 text-center tracking-wide">
+                    III. ANÁLISES TEMÁTICAS ESPECIALIZADAS
+                </h2>
+                
+                <!-- Análise 1 -->
+                <div class="bg-paper-white rounded-lg shadow-lg mb-8 overflow-hidden border-l-4 border-dark-red">
+                    <button class="faq-button w-full text-left p-8 bg-academic-gray text-off-white hover:bg-dark-red transition-colors flex justify-between items-center" data-target="faq1">
+                        <h3 class="text-xl font-academic font-semibold tracking-wide">3.1 RUPTURA INSTITUCIONAL DE 1964: ANÁLISE ESTRUTURAL</h3>
+                        <svg class="w-6 h-6 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div id="faq1" class="accordion-content">
+                        <div class="p-8 bg-gray-50">
+                            <div class="methodology-box rounded-lg p-6 mb-6">
+                                <h4 class="font-bold text-academic-gray mb-3">HIPÓTESE CENTRAL</h4>
+                                <p class="text-gray-700 leading-relaxed text-justify">
+                                    O golpe de 1964 constituiu uma ruptura institucional planejada e executada por uma coalizão civil-militar, 
+                                    com apoio externo, visando impedir transformações estruturais na sociedade brasileira e implementar 
+                                    um modelo de desenvolvimento capitalista associado e autoritário.
+                                </p>
+                            </div>
+                            
+                            <h4 class="font-semibold text-dark-red mb-4 text-lg">VARIÁVEIS EXPLICATIVAS</h4>
+                            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <h5 class="font-bold text-academic-gray mb-3">Fatores Estruturais</h5>
+                                    <ul class="space-y-2 text-sm text-gray-700">
+                                        <li class="border-l-2 border-dark-red pl-3">Crise do modelo de substituição de importações</li>
+                                        <li class="border-l-2 border-dark-red pl-3">Pressões distributivas crescentes</li>
+                                        <li class="border-l-2 border-dark-red pl-3">Conflitos de classe intensificados</li>
+                                        <li class="border-l-2 border-dark-red pl-3">Dependência externa estrutural</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-academic-gray mb-3">Fatores Conjunturais</h5>
+                                    <ul class="space-y-2 text-sm text-gray-700">
+                                        <li class="border-l-2 border-medium-red pl-3">Radicalização política pós-1961</li>
+                                        <li class="border-l-2 border-medium-red pl-3">Mobilização popular crescente</li>
+                                        <li class="border-l-2 border-medium-red pl-3">Crise de hegemonia das classes dominantes</li>
+                                        <li class="border-l-2 border-medium-red pl-3">Intervenção norte-americana direta</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="academic-quote p-6 rounded-lg mb-6">
+                                <h5 class="font-bold text-academic-gray mb-3">CRONOLOGIA CRÍTICA</h5>
+                                <div class="space-y-3 text-sm">
+                                    <div class="flex">
+                                        <span class="font-mono text-dark-red mr-4">13/03/1964</span>
+                                        <span>Comício da Central do Brasil - Anúncio das Reformas de Base</span>
+                                    </div>
+                                    <div class="flex">
+                                        <span class="font-mono text-dark-red mr-4">19/03/1964</span>
+                                        <span>Marcha da Família com Deus pela Liberdade (São Paulo)</span>
+                                    </div>
+                                    <div class="flex">
+                                        <span class="font-mono text-dark-red mr-4">30/03/1964</span>
+                                        <span>Revolta dos Marinheiros - Pretexto para intervenção</span>
+                                    </div>
+                                    <div class="flex">
+                                        <span class="font-mono text-dark-red mr-4">31/03/1964</span>
+                                        <span>Início do movimento militar em Minas Gerais</span>
+                                    </div>
+                                    <div class="flex">
+                                        <span class="font-mono text-dark-red mr-4">01/04/1964</span>
+                                        <span>Fuga de Goulart para o Uruguai - Consumação do golpe</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-red-50 border border-red-200 rounded-lg p-6">
+                                <h5 class="font-bold text-dark-red mb-3">CONCLUSÕES ANALÍTICAS</h5>
+                                <p class="text-gray-700 text-sm leading-relaxed text-justify">
+                                    A análise documental evidencia que o golpe de 1964 não foi uma reação espontânea a uma suposta "ameaça comunista", 
+                                    mas uma operação cuidadosamente planejada por setores das classes dominantes, com apoio logístico e financeiro 
+                                    norte-americano, visando impedir reformas estruturais e garantir a manutenção do status quo socioeconômico.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Análise 2 -->
+                <div class="bg-paper-white rounded-lg shadow-lg mb-8 overflow-hidden border-l-4 border-dark-red">
+                    <button class="faq-button w-full text-left p-8 bg-academic-gray text-off-white hover:bg-dark-red transition-colors flex justify-between items-center" data-target="faq2">
+                        <h3 class="text-xl font-academic font-semibold tracking-wide">3.2 SISTEMATIZAÇÃO DA TORTURA: ANÁLISE INSTITUCIONAL</h3>
+                        <svg class="w-6 h-6 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div id="faq2" class="accordion-content">
+                        <div class="p-8 bg-gray-50">
+                            <div class="methodology-box rounded-lg p-6 mb-6">
+                                <h4 class="font-bold text-academic-gray mb-3">MARCO TEÓRICO</h4>
+                                <p class="text-gray-700 leading-relaxed text-justify">
+                                    A tortura no regime militar brasileiro não constituiu prática esporádica ou excepcional, mas elemento 
+                                    estrutural do aparato repressivo, institucionalizada através de órgãos especializados, metodologias 
+                                    padronizadas e doutrina de segurança nacional que legitimava sua utilização.
+                                </p>
+                            </div>
+                            
+                            <h4 class="font-semibold text-dark-red mb-4 text-lg">ARQUITETURA REPRESSIVA</h4>
+                            <div class="grid md:grid-cols-3 gap-6 mb-6">
+                                <div class="methodology-box rounded-lg p-4">
+                                    <h5 class="font-bold text-academic-gray mb-3 text-center">ÓRGÃOS CENTRAIS</h5>
+                                    <ul class="text-xs space-y-1 text-gray-700">
+                                        <li>• SNI (Serviço Nacional de Informações)</li>
+                                        <li>• DOI-CODI (Destacamento de Operações de Informações)</li>
+                                        <li>• OBAN (Operação Bandeirante)</li>
+                                        <li>• CIE (Centro de Informações do Exército)</li>
+                                        <li>• CENIMAR (Centro de Informações da Marinha)</li>
+                                    </ul>
+                                </div>
+                                <div class="methodology-box rounded-lg p-4">
+                                    <h5 class="font-bold text-academic-gray mb-3 text-center">METODOLOGIA</h5>
+                                    <ul class="text-xs space-y-1 text-gray-700">
+                                        <li>• Manuais de interrogatório</li>
+                                        <li>• Treinamento especializado</li>
+                                        <li>• Técnicas psicológicas</li>
+                                        <li>• Instrumentos padronizados</li>
+                                        <li>• Protocolos de ocultação</li>
+                                    </ul>
+                                </div>
+                                <div class="methodology-box rounded-lg p-4">
+                                    <h5 class="font-bold text-academic-gray mb-3 text-center">JUSTIFICAÇÃO</h5>
+                                    <ul class="text-xs space-y-1 text-gray-700">
+                                        <li>• Doutrina de Segurança Nacional</li>
+                                        <li>• "Guerra revolucionária"</li>
+                                        <li>• "Inimigo interno"</li>
+                                        <li>• "Estado de necessidade"</li>
+                                        <li>• Sigilo institucional</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="academic-quote p-6 rounded-lg mb-6">
+                                <h5 class="font-bold text-academic-gray mb-4">DADOS QUANTITATIVOS CONSOLIDADOS</h5>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <h6 class="font-semibold text-dark-red mb-2">Vítimas Identificadas</h6>
+                                        <div class="space-y-2 text-sm">
+                                            <div class="flex justify-between border-b border-gray-300 pb-1">
+                                                <span>Torturados documentados:</span>
+                                                <span class="font-mono text-dark-red">20.000+</span>
+                                            </div>
+                                            <div class="flex justify-between border-b border-gray-300 pb-1">
+                                                <span>Mortos em tortura:</span>
+                                                <span class="font-mono text-dark-red">210</span>
+                                            </div>
+                                            <div class="flex justify-between border-b border-gray-300 pb-1">
+                                                <span>Desaparecidos:</span>
+                                                <span class="font-mono text-dark-red">224</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h6 class="font-semibold text-dark-red mb-2">Perpetradores</h6>
+                                        <div class="space-y-2 text-sm">
+                                            <div class="flex justify-between border-b border-gray-300 pb-1">
+                                                <span>Agentes identificados:</span>
+                                                <span class="font-mono text-dark-red">377</span>
+                                            </div>
+                                            <div class="flex justify-between border-b border-gray-300 pb-1">
+                                                <span>Locais de tortura:</span>
+                                                <span class="font-mono text-dark-red">245</span>
+                                            </div>
+                                            <div class="flex justify-between border-b border-gray-300 pb-1">
+                                                <span>Processos judiciais:</span>
+                                                <span class="font-mono text-dark-red">0</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
+                                <h5 class="font-bold text-dark-red mb-3">TIPOLOGIA DOS MÉTODOS</h5>
+                                <div class="grid md:grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <h6 class="font-semibold mb-2">Tortura Física</h6>
+                                        <ul class="space-y-1 text-gray-700">
+                                            <li>• Pau-de-arara</li>
+                                            <li>• Choques elétricos</li>
+                                            <li>• Afogamento</li>
+                                            <li>• Espancamentos</li>
+                                            <li>• Queimaduras</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h6 class="font-semibold mb-2">Tortura Psicológica</h6>
+                                        <ul class="space-y-1 text-gray-700">
+                                            <li>• Ameaças a familiares</li>
+                                            <li>• Privação sensorial</li>
+                                            <li>• Humilhações</li>
+                                            <li>• Isolamento prolongado</li>
+                                            <li>• Simulação de execução</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="academic-quote p-6 rounded-lg">
+                                <p class="text-gray-700 mb-3 leading-relaxed">
+                                    "A tortura foi uma política de Estado, praticada de forma sistemática e disseminada, 
+                                    atingindo milhares de brasileiros e constituindo-se em uma das mais graves violações 
+                                    de direitos humanos cometidas pelo Estado brasileiro."
+                                </p>
+                                <p class="citation text-right">— Comissão Nacional da Verdade, Relatório Final, 2014</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Análise 3 -->
+                <div class="bg-paper-white rounded-lg shadow-lg mb-8 overflow-hidden border-l-4 border-dark-red">
+                    <button class="faq-button w-full text-left p-8 bg-academic-gray text-off-white hover:bg-dark-red transition-colors flex justify-between items-center" data-target="faq3">
+                        <h3 class="text-xl font-academic font-semibold tracking-wide">3.3 DIMENSÃO INTERNACIONAL: ANÁLISE GEOPOLÍTICA</h3>
+                        <svg class="w-6 h-6 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div id="faq3" class="accordion-content">
+                        <div class="p-8 bg-gray-50">
+                            <div class="methodology-box rounded-lg p-6 mb-6">
+                                <h4 class="font-bold text-academic-gray mb-3">QUADRO ANALÍTICO</h4>
+                                <p class="text-gray-700 leading-relaxed text-justify">
+                                    O posicionamento internacional frente ao golpe de 1964 e ao regime militar subsequente refletiu 
+                                    as dinâmicas da Guerra Fria, evidenciando a subordinação dos direitos humanos aos interesses 
+                                    geopolíticos das potências hegemônicas e a instrumentalização das ditaduras latino-americanas 
+                                    na estratégia de contenção do comunismo.
+                                </p>
+                            </div>
+                            
+                            <h4 class="font-semibold text-dark-red mb-4 text-lg">MATRIZ DE POSICIONAMENTOS</h4>
+                            <div class="grid md:grid-cols-2 gap-8 mb-6">
+                                <div class="bg-green-50 border border-green-200 rounded-lg p-6">
+                                    <h5 class="font-bold text-academic-gray mb-4 text-center">BLOCO OCIDENTAL - APOIO</h5>
+                                    <div class="space-y-4">
+                                        <div class="border-l-4 border-green-500 pl-4">
+                                            <h6 class="font-semibold text-green-700">Estados Unidos</h6>
+                                            <ul class="text-sm text-gray-700 mt-1 space-y-1">
+                                                <li>• Operação Brother Sam (apoio militar)</li>
+                                                <li>• Reconhecimento imediato (2 de abril)</li>
+                                                <li>• Financiamento via USAID</li>
+                                                <li>• Treinamento de oficiais (Escola das Américas)</li>
+                                            </ul>
+                                        </div>
+                                        <div class="border-l-4 border-green-400 pl-4">
+                                            <h6 class="font-semibold text-green-700">Reino Unido</h6>
+                                            <ul class="text-sm text-gray-700 mt-1 space-y-1">
+                                                <li>• Reconhecimento diplomático rápido</li>
+                                                <li>• Manutenção de relações comerciais</li>
+                                                <li>• Apoio em fóruns internacionais</li>
+                                            </ul>
+                                        </div>
+                                        <div class="border-l-4 border-green-300 pl-4">
+                                            <h6 class="font-semibold text-green-700">Alemanha Ocidental</h6>
+                                            <ul class="text-sm text-gray-700 mt-1 space-y-1">
+                                                <li>• Cooperação econômica intensificada</li>
+                                                <li>• Transferência de tecnologia</li>
+                                                <li>• Investimentos industriais</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="bg-red-50 border border-red-200 rounded-lg p-6">
+                                    <h5 class="font-bold text-academic-gray mb-4 text-center">BLOCO SOCIALISTA - OPOSIÇÃO</h5>
+                                    <div class="space-y-4">
+                                        <div class="border-l-4 border-red-500 pl-4">
+                                            <h6 class="font-semibold text-red-700">União Soviética</h6>
+                                            <ul class="text-sm text-gray-700 mt-1 space-y-1">
+                                                <li>• Condenação oficial do golpe</li>
+                                                <li>• Denúncias na ONU</li>
+                                                <li>• Apoio a exilados políticos</li>
+                                                <li>• Propaganda anti-regime</li>
+                                            </ul>
+                                        </div>
+                                        <div class="border-l-4 border-red-400 pl-4">
+                                            <h6 class="font-semibold text-red-700">Cuba</h6>
+                                            <ul class="text-sm text-gray-700 mt-1 space-y-1">
+                                                <li>• Rompimento de relações diplomáticas</li>
+                                                <li>• Apoio a movimentos de resistência</li>
+                                                <li>• Treinamento de guerrilheiros</li>
+                                            </ul>
+                                        </div>
+                                        <div class="border-l-4 border-red-300 pl-4">
+                                            <h6 class="font-semibold text-red-700">China Popular</h6>
+                                            <ul class="text-sm text-gray-700 mt-1 space-y-1">
+                                                <li>• Críticas ao imperialismo norte-americano</li>
+                                                <li>• Apoio retórico aos perseguidos</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-6 mb-6">
+                                <h5 class="font-bold text-academic-gray mb-4">OPERAÇÃO CONDOR: COORDENAÇÃO REPRESSIVA REGIONAL</h5>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <h6 class="font-semibold text-yellow-700 mb-2">Países Participantes</h6>
+                                        <ul class="text-sm space-y-1 text-gray-700">
+                                            <li>• Brasil (1964-1985)</li>
+                                            <li>• Argentina (1976-1983)</li>
+                                            <li>• Chile (1973-1990)</li>
+                                            <li>• Uruguai (1973-1985)</li>
+                                            <li>• Paraguai (1954-1989)</li>
+                                            <li>• Bolívia (1971-1978)</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h6 class="font-semibold text-yellow-700 mb-2">Mecanismos Operacionais</h6>
+                                        <ul class="text-sm space-y-1 text-gray-700">
+                                            <li>• Troca de informações de inteligência</li>
+                                            <li>• Perseguição transfronteiriça</li>
+                                            <li>• Sequestros e assassinatos</li>
+                                            <li>• Coordenação logística</li>
+                                            <li>• Apoio técnico norte-americano</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="academic-quote p-6 rounded-lg mb-6">
+                                <h5 class="font-bold text-academic-gray mb-3">DADOS ESTATÍSTICOS REGIONAIS</h5>
+                                <div class="grid md:grid-cols-4 gap-4 text-center text-sm">
+                                    <div class="border-r border-gray-300">
+                                        <div class="text-2xl font-bold text-dark-red">60.000+</div>
+                                        <div class="text-gray-600">Mortos (Cone Sul)</div>
+                                    </div>
+                                    <div class="border-r border-gray-300">
+                                        <div class="text-2xl font-bold text-dark-red">30.000+</div>
+                                        <div class="text-gray-600">Desaparecidos</div>
+                                    </div>
+                                    <div class="border-r border-gray-300">
+                                        <div class="text-2xl font-bold text-dark-red">400.000+</div>
+                                        <div class="text-gray-600">Presos Políticos</div>
+                                    </div>
+                                    <div>
+                                        <div class="text-2xl font-bold text-dark-red">1.000.000+</div>
+                                        <div class="text-gray-600">Exilados</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="academic-quote p-6 rounded-lg">
+                                <p class="text-gray-700 mb-3 leading-relaxed">
+                                    "A Operação Condor representou a institucionalização do terrorismo de Estado em escala continental, 
+                                    demonstrando como as ditaduras de segurança nacional constituíram um projeto coordenado de 
+                                    reestruturação autoritária das sociedades latino-americanas sob hegemonia norte-americana."
+                                </p>
+                                <p class="citation text-right">— MCSHERRY, J. Patrice. Predatory States, 2005</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Adicional 4 -->
+                <div class="bg-white rounded-lg shadow-lg mb-6 overflow-hidden">
+                    <button class="faq-button w-full text-left p-6 bg-dark-red text-off-white hover:bg-medium-red transition-colors flex justify-between items-center" data-target="faq4">
+                        <h3 class="text-xl font-semibold">Quais foram os principais Atos Institucionais e suas consequências?</h3>
+                        <svg class="w-6 h-6 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div id="faq4" class="accordion-content">
+                        <div class="p-6 bg-gray-50">
+                            <div class="space-y-4">
+                                <div class="border-l-4 border-medium-red pl-4">
+                                    <h4 class="font-semibold text-medium-red">AI-1 (1964)</h4>
+                                    <p>Suspendeu direitos políticos, permitiu cassações de mandatos e aposentadorias compulsórias.</p>
+                                </div>
+                                <div class="border-l-4 border-medium-red pl-4">
+                                    <h4 class="font-semibold text-medium-red">AI-2 (1965)</h4>
+                                    <p>Extinguiu partidos políticos, criou bipartidarismo (ARENA e MDB).</p>
+                                </div>
+                                <div class="border-l-4 border-medium-red pl-4">
+                                    <h4 class="font-semibold text-medium-red">AI-5 (1968)</h4>
+                                    <p>O mais duro: fechou Congresso, suspendeu habeas corpus, instituiu censura prévia.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Adicional 5 -->
+                <div class="bg-white rounded-lg shadow-lg mb-6 overflow-hidden">
+                    <button class="faq-button w-full text-left p-6 bg-dark-red text-off-white hover:bg-medium-red transition-colors flex justify-between items-center" data-target="faq5">
+                        <h3 class="text-xl font-semibold">Como foi o processo de redemocratização?</h3>
+                        <svg class="w-6 h-6 transform transition-transform faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div id="faq5" class="accordion-content">
+                        <div class="p-6 bg-gray-50">
+                            <p class="mb-4 leading-relaxed">
+                                A redemocratização foi um processo gradual e controlado pelos militares, conhecido como "abertura lenta, gradual e segura".
+                            </p>
+                            <h4 class="font-semibold text-medium-red mb-3">Marcos da Redemocratização:</h4>
+                            <ul class="list-disc list-inside space-y-2">
+                                <li><strong>1974-1979:</strong> Governo Geisel inicia distensão</li>
+                                <li><strong>1979:</strong> Lei de Anistia e fim do AI-5</li>
+                                <li><strong>1982:</strong> Eleições diretas para governadores</li>
+                                <li><strong>1984:</strong> Campanha "Diretas Já"</li>
+                                <li><strong>1985:</strong> Eleição indireta de Tancredo Neves</li>
+                                <li><strong>1988:</strong> Nova Constituição</li>
+                                <li><strong>1989:</strong> Primeira eleição presidencial direta</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bibliografia -->
+    <section id="recursos" class="py-20 bg-paper-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-academic font-bold text-academic-gray mb-12 text-center tracking-wide">
+                    IV. REFERÊNCIAS BIBLIOGRÁFICAS E FONTES
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div class="bg-gray-50 rounded-lg p-8 border-l-4 border-dark-red">
+                        <h3 class="text-xl font-bold text-academic-gray mb-6">FONTES PRIMÁRIAS</h3>
+                        <div class="space-y-4 text-sm">
+                            <div class="border-b border-gray-300 pb-3">
+                                <p class="font-semibold text-gray-800">BRASIL. Comissão Nacional da Verdade.</p>
+                                <p class="text-gray-700 italic">Relatório Final da Comissão Nacional da Verdade.</p>
+                                <p class="text-gray-600">Brasília: CNV, 2014. 3 volumes.</p>
+                            </div>
+                            <div class="border-b border-gray-300 pb-3">
+                                <p class="font-semibold text-gray-800">ARQUIVO NACIONAL.</p>
+                                <p class="text-gray-700 italic">Documentos Revelados: Os Arquivos da Ditadura.</p>
+                                <p class="text-gray-600">Rio de Janeiro: AN, 2005-2014.</p>
+                            </div>
+                            <div class="border-b border-gray-300 pb-3">
+                                <p class="font-semibold text-gray-800">BRASIL. Secretaria Especial dos Direitos Humanos.</p>
+                                <p class="text-gray-700 italic">Direito à Memória e à Verdade.</p>
+                                <p class="text-gray-600">Brasília: SEDH, 2007.</p>
+                            </div>
+                            <div class="pb-3">
+                                <p class="font-semibold text-gray-800">CENTRO DE PESQUISA E DOCUMENTAÇÃO (CPDOC-FGV).</p>
+                                <p class="text-gray-700 italic">Arquivo Gustavo Capanema; Arquivo Getúlio Vargas.</p>
+                                <p class="text-gray-600">Rio de Janeiro: FGV, 1964-1985.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 rounded-lg p-8 border-l-4 border-medium-red">
+                        <h3 class="text-xl font-bold text-academic-gray mb-6">BIBLIOGRAFIA ESPECIALIZADA</h3>
+                        <div class="space-y-4 text-sm">
+                            <div class="border-b border-gray-300 pb-3">
+                                <p class="font-semibold text-gray-800">DREIFUSS, René Armand.</p>
+                                <p class="text-gray-700 italic">1964: A Conquista do Estado.</p>
+                                <p class="text-gray-600">Petrópolis: Vozes, 1981.</p>
+                            </div>
+                            <div class="border-b border-gray-300 pb-3">
+                                <p class="font-semibold text-gray-800">FICO, Carlos.</p>
+                                <p class="text-gray-700 italic">Como Eles Agiam: Os Subterrâneos da Ditadura Militar.</p>
+                                <p class="text-gray-600">Rio de Janeiro: Record, 2001.</p>
+                            </div>
+                            <div class="border-b border-gray-300 pb-3">
+                                <p class="font-semibold text-gray-800">REIS, Daniel Aarão (Org.).</p>
+                                <p class="text-gray-700 italic">O Golpe e a Ditadura Militar: 40 Anos Depois.</p>
+                                <p class="text-gray-600">São Paulo: EDUSC, 2004.</p>
+                            </div>
+                            <div class="pb-3">
+                                <p class="font-semibold text-gray-800">MCSHERRY, J. Patrice.</p>
+                                <p class="text-gray-700 italic">Predatory States: Operation Condor and Covert War.</p>
+                                <p class="text-gray-600">Lanham: Rowman & Littlefield, 2005.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-8 mb-8">
+                    <h3 class="text-2xl font-bold text-academic-gray mb-6 text-center">ARQUIVOS E CENTROS DE DOCUMENTAÇÃO</h3>
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="methodology-box rounded-lg p-6 text-center">
+                            <div class="w-12 h-12 bg-dark-red rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-6 h-6 text-off-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                            </div>
+                            <h4 class="font-bold text-academic-gray mb-3">ARQUIVO NACIONAL</h4>
+                            <p class="text-sm text-gray-600">Documentos oficiais do regime militar, correspondências e relatórios de inteligência.</p>
+                        </div>
+                        <div class="methodology-box rounded-lg p-6 text-center">
+                            <div class="w-12 h-12 bg-dark-red rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-6 h-6 text-off-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                                </svg>
+                            </div>
+                            <h4 class="font-bold text-academic-gray mb-3">CPDOC-FGV</h4>
+                            <p class="text-sm text-gray-600">Centro de Pesquisa e Documentação de História Contemporânea do Brasil.</p>
+                        </div>
+                        <div class="methodology-box rounded-lg p-6 text-center">
+                            <div class="w-12 h-12 bg-dark-red rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-6 h-6 text-off-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                                </svg>
+                            </div>
+                            <h4 class="font-bold text-academic-gray mb-3">CEMDP</h4>
+                            <p class="text-sm text-gray-600">Comissão Especial sobre Mortos e Desaparecidos Políticos.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="academic-quote p-8 rounded-lg">
+                    <h3 class="text-xl font-bold text-academic-gray mb-4 text-center">NOTA METODOLÓGICA</h3>
+                    <p class="text-gray-700 leading-relaxed text-justify mb-4">
+                        Esta pesquisa fundamenta-se na análise crítica de fontes primárias e secundárias, privilegiando 
+                        a documentação oficial desclassificada, relatórios de comissões da verdade e bibliografia acadêmica 
+                        especializada. A metodologia adotada busca o cruzamento de fontes diversas para garantir a 
+                        confiabilidade das informações apresentadas.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed text-justify">
+                        Os dados quantitativos apresentados baseiam-se nos números oficiais consolidados pela Comissão 
+                        Nacional da Verdade (2014), reconhecendo-se que o número real de vítimas pode ser superior 
+                        devido às práticas de ocultação sistemática adotadas pelo regime militar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-academic-gray text-off-white py-16 border-t-4 border-dark-red">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-academic font-bold mb-2 tracking-wide">INSTITUTO DE PESQUISA HISTÓRICA</h3>
+                    <p class="text-gray-300 text-sm uppercase tracking-wider">Centro de Estudos sobre Autoritarismo no Brasil</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8 mb-8 text-sm">
+                    <div class="text-center">
+                        <h4 class="font-bold mb-3 text-light-red">MISSÃO INSTITUCIONAL</h4>
+                        <p class="text-gray-300 leading-relaxed">
+                            Promover a pesquisa científica e a preservação da memória histórica sobre o período autoritário brasileiro.
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <h4 class="font-bold mb-3 text-light-red">COMPROMISSO ÉTICO</h4>
+                        <p class="text-gray-300 leading-relaxed">
+                            Garantir o rigor metodológico e a responsabilidade social na produção do conhecimento histórico.
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <h4 class="font-bold mb-3 text-light-red">MEMÓRIA E VERDADE</h4>
+                        <p class="text-gray-300 leading-relaxed">
+                            Contribuir para a construção de uma sociedade democrática através do conhecimento histórico.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="border-t border-gray-600 pt-8">
+                    <div class="academic-quote p-6 rounded-lg bg-gray-700 mb-6">
+                        <p class="text-gray-200 text-center leading-relaxed italic">
+                            "Um povo que não conhece a sua história está condenado a repeti-la. 
+                            A memória é um direito humano fundamental e um dever do Estado democrático."
+                        </p>
+                        <p class="text-right text-gray-400 text-sm mt-3">— Comissão Nacional da Verdade</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <p class="text-gray-400 text-xs uppercase tracking-wider">
+                            © 2024 Instituto de Pesquisa Histórica • Todos os direitos reservados
+                        </p>
+                        <p class="text-gray-500 text-xs mt-2">
+                            Desenvolvido para fins educacionais e de pesquisa acadêmica
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // FAQ accordion functionality
+        document.querySelectorAll('.faq-button').forEach(button => {
+            button.addEventListener('click', function() {
+                const targetId = this.getAttribute('data-target');
+                const content = document.getElementById(targetId);
+                const icon = this.querySelector('.faq-icon');
+                
+                // Close all other accordions
+                document.querySelectorAll('.accordion-content').forEach(item => {
+                    if (item.id !== targetId) {
+                        item.classList.remove('active');
+                        const otherIcon = item.previousElementSibling.querySelector('.faq-icon');
+                        otherIcon.style.transform = 'rotate(0deg)';
+                    }
+                });
+                
+                // Toggle current accordion
+                content.classList.toggle('active');
+                
+                // Rotate icon
+                if (content.classList.contains('active')) {
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    icon.style.transform = 'rotate(0deg)';
+                }
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('section > div').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'986e7e82d7e5f1ab',t:'MTc1OTE4MDUwOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
